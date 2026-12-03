@@ -1,0 +1,20 @@
+# Visual Studio / C++ build artifacts & caches
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.ipch
+*.db
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.log
+*.exe
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
